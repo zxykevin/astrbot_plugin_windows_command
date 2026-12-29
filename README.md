@@ -120,3 +120,7 @@ python -m unittest discover -s tests -v
 ```
 
 单元测试不连接真实 Windows，也不会执行命令。
+
+## License
+
+本项目的自研代码采用 [MITNC-1.1（MIT + No Capture）](LICENSE) 许可。第三方内容保留原有许可。
